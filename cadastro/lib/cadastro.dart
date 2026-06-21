@@ -1,0 +1,1 @@
+export 'src/cadastro_module.dart';
