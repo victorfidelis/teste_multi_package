@@ -13,6 +13,8 @@ dependencies:
     sdk: flutter
 
   cupertino_icons: ^1.0.8
+  erp_core:
+    path: ../erp_core
   cadastro: 
     path: ../cadastro
   financeiro:
