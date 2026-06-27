@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:principal/src/shell/state/tab_manager.dart';
+import 'package:provider/provider.dart';
 import 'shell/shell_page.dart';
 
 class App extends StatelessWidget {
@@ -6,10 +8,13 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'ERP',
-      debugShowCheckedModeBanner: false,
-      home: const ShellPage(),
+    return ChangeNotifierProvider(
+      create: (_) => TabManager(),
+      child: MaterialApp(
+        title: 'ERP',
+        debugShowCheckedModeBanner: false,
+        home: const ShellPage(),
+      ),
     );
   }
 }

@@ -1,6 +1,6 @@
+import 'package:cadastro/src/cadastro_root.dart';
 import 'package:erp_core/erp_core.dart';
 import 'package:flutter/material.dart';
-import 'pages/cadastro_home_page.dart';
 
 class CadastroModule implements ErpModule {
 
@@ -12,6 +12,6 @@ class CadastroModule implements ErpModule {
 
   @override
   Widget createRoot() {
-    return const CadastroHomePage();
+    return const CadastroRoot();
   }
 }

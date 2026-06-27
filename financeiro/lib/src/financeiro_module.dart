@@ -1,5 +1,5 @@
 import 'package:erp_core/erp_core.dart';
-import 'package:financeiro/src/pages/financeiro_home_page.dart';
+import 'package:financeiro/src/financeiro_root.dart';
 import 'package:flutter/material.dart';
 
 class FinanceiroModule implements ErpModule {
@@ -12,7 +12,7 @@ class FinanceiroModule implements ErpModule {
 
   @override
   Widget createRoot() {
-    return const FinanceiroHomePage();
+    return const FinanceiroRoot();
   }
 
 }
